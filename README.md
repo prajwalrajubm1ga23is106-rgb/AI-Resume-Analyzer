@@ -22,7 +22,7 @@ Tech Stack
 Installation
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/prajzz/AI-Resume-Analyzer.git>
 cd AI-Resume-Analyzer
 pip install -r requirements.txt
 streamlit run app.py
