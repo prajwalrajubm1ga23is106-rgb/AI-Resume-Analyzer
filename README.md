@@ -30,5 +30,5 @@ streamlit run app.py
 
 Future Improvements
 
-- Resume scoring
+
 - Job matching
